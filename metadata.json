@@ -1,0 +1,6 @@
+{
+  "name": "AtomQuest: Nuclear Command & Safety System",
+  "description": "An advanced AI-integrated monitoring and safety management system for nuclear power plants, featuring real-time diagnostics, predictive maintenance, and emergency response protocols.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

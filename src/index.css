@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-wine-950: #1a0505;
+  --color-wine-900: #2d0b0b;
+  --color-wine-800: #4a0e0e;
+  --color-wine-700: #6b0f1a;
+  --color-wine-600: #8c1024;
+  --color-wine-500: #af112d;
+  
+  --color-accent-gold: #d4af37;
+  --color-accent-rose: #e5b9b9;
+}
+
+body {
+  @apply bg-wine-950 text-accent-rose font-sans antialiased;
+}
+
+.glass-panel {
+  @apply bg-wine-900/40 backdrop-blur-md border border-wine-800/50 rounded-xl;
+}
+
+.btn-primary {
+  @apply px-4 py-2 bg-wine-700 hover:bg-wine-600 text-white rounded-lg transition-all duration-200 font-medium;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-accent-rose to-accent-gold;
+}
